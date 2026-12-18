@@ -138,3 +138,7 @@ process names and loaded models; use `--host 127.0.0.1` (and an SSH tunnel) if t
 powertracker uninstall            # or: make uninstall
 rm -rf ~/Library/Application\ Support/PowerTracker   # history and the installed binary
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
